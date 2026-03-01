@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mehran Sindh | Traditional Heritage E-commerce</title>
+    <meta name="description"
+        content="Discover the royal heritage of Sindh. Shop traditional Ajrak, Topi, and artisanal crafts.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Background Patterns -->
+    <div class="background-pattern"></div>
+
+    <!-- Navigation Bar -->
+    <nav id="main-nav">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="#">
+                    <img src="logo.png" alt="Mehran Sindh Heritage Logo" class="brand-logo">
+                </a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#shop">Shop</a></li>
+                <li><a href="#heritage">Our Heritage</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <div class="search-container">
+                    <a href="#" class="search-btn"><i class="fa-solid fa-magnifying-glass"></i></a>
+                    <button id="voice-search-btn" title="Voice Search (Sindhi/Urdu)"><i
+                            class="fa-solid fa-microphone"></i></button>
+                    <div id="voice-indicator" class="hidden">Listening... بولیں / چئو</div>
+                </div>
+                <a href="#" class="cart-btn"><i class="fa-solid fa-shopping-bag"></i><span
+                        class="cart-count">0</span></a>
+                <button class="mobile-menu-btn"><i class="fa-solid fa-bars"></i></button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Slider -->
+    <section id="home" class="hero">
+        <div class="slider">
+            <div class="slide active">
+                <div class="slide-content">
+                    <h2 class="slide-tagline">Exquisite Royal Heritage</h2>
+                    <h1 class="slide-title">Traditional Ajrak & Topi</h1>
+                    <p class="slide-description">Experience the soul of Sindh with our hand-printed Ajraks and
+                        intricately embroidered Topis, crafted by master artisans.</p>
+                    <div class="slide-cta">
+                        <a href="#shop" class="btn primary">Shop Collection</a>
+                        <a href="#heritage" class="btn secondary">Learn More</a>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Additional slides can be added here -->
+        </div>
+        <div class="slider-controls">
+            <button class="prev-slide"><i class="fa-solid fa-arrow-left"></i></button>
+            <button class="next-slide"><i class="fa-solid fa-arrow-right"></i></button>
+            <div class="scroll-indicator">
+                <div class="mouse"></div>
+                <span>Scroll Down</span>
+            </div>
+    </section>
+
+
+    <!-- Bottom Navigation Bar (Mobile) -->
+    <nav class="bottom-nav">
+        <a href="#home" class="active"><i class="fa-solid fa-house"></i><span>Home</span></a>
+        <a href="#categories"><i class="fa-solid fa-list-ul"></i><span>Categories</span></a>
+        <a href="#featured"><i class="fa-solid fa-shopping-cart"></i><span>Cart</span></a>
+        <a href="#profile"><i class="fa-solid fa-user"></i><span>Profile</span></a>
+    </nav>
+
+    <!-- Main Content Wrapper -->
+    <main class="main-wrapper">
+        <!-- Sidebar Filters (Desktop Only) -->
+        <aside class="sidebar">
+            <div class="filter-section">
+                <h4>Heritage Type</h4>
+                <label class="checkbox-container">Ajrak Traditional
+                    <input type="checkbox" checked="checked">
+                    <span class="checkmark"></span>
+                </label>
+                <label class="checkbox-container">Hand Embroidered
+                    <input type="checkbox">
+                    <span class="checkmark"></span>
+                </label>
+                <label class="checkbox-container">Block Printed
+                    <input type="checkbox">
+                    <span class="checkmark"></span>
+                </label>
+            </div>
+            <div class="filter-section">
+                <h4>Price Range</h4>
+                <input type="range" min="500" max="10000" value="5000" class="slider-range">
+                <div class="price-labels">
+                    <span>Rs. 500</span>
+                    <span>Rs. 10k</span>
+                </div>
+            </div>
+        </aside>
+
+        <section class="content-area">
+            <!-- Men's Section: Cultural Identity -->
+            <section id="mens-heritage" class="categories reveal">
+                <div class="section-header">
+                    <span class="subtitle">Men's Collection</span>
+                    <h2>Cultural Identity</h2>
+                    <p>Authentic hand-crafted heritage for the modern Sindhi man.</p>
+                </div>
+                <div class="horizontal-scroll">
+                    <!-- Sindhi Topi -->
+                    <div class="category-item-box">
+                        <div class="category-icon-box"><i class="fa-solid fa-hat-cowboy-side"></i></div>
+                        <h3>Sindhi Topi</h3>
+                        <p>Artisanal Handwork</p>
+                    </div>
+                    <!-- Patko -->
+                    <div class="category-item-box">
+                        <div class="category-icon-box"><i class="fa-solid fa-scroll"></i></div>
+                        <h3>Patko</h3>
+                        <p>Royal Turbans</p>
+                    </div>
+                    <!-- Ajrak Waistcoats -->
+                    <div class="category-item-box">
+                        <div class="category-icon-box"><i class="fa-solid fa-shirt"></i></div>
+                        <h3>Ajrak Waistcoats</h3>
+                        <p>Heritage Vests</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Women's Section: Traditional Elegance -->
+            <section id="womens-craft" class="categories reveal">
+                <div class="section-header">
+                    <span class="subtitle">Women's Collection</span>
+                    <h2>Traditional Elegance</h2>
+                    <p>Exquisite craftsmanship celebrating the grace of Sindh.</p>
+                </div>
+                <div class="horizontal-scroll">
+                    <!-- Saggi -->
+                    <div class="category-item-box">
+                        <div class="category-icon-box"><i class="fa-solid fa-gem"></i></div>
+                        <h3>Saggi</h3>
+                        <p>Hair Ornaments</p>
+                    </div>
+                    <!-- Kangan -->
+                    <div class="category-item-box">
+                        <div class="category-icon-box"><i class="fa-solid fa-ring"></i></div>
+                        <h3>Kangan</h3>
+                        <p>Royal Bangles</p>
+                    </div>
+                    <!-- Embroidered Suits -->
+                    <div class="category-item-box">
+                        <div class="category-icon-box"><i class="fa-solid fa-vest-patches"></i></div>
+                        <h3>Embroidered Suits</h3>
+                        <p>Hand-stitched Ralli & Gaj</p>
+                    </div>
+                    <!-- Peshgir -->
+                    <div class="category-item-box">
+                        <div class="category-icon-box"><i class="fa-solid fa-mountain-sun"></i></div>
+                        <h3>Peshgir</h3>
+                        <p>Traditional Wraps</p>
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- Product Quiz Section -->
+            <section id="quiz" class="quiz-section reveal">
+                <div class="quiz-container">
+                    <span class="subtitle">Personalized Experience</span>
+                    <h2>Find Your Heritage Match</h2>
+                    <p>Answer 3 quick questions to discover which Sindhi masterpiece reflects your soul.</p>
+                    <div id="quiz-box">
+                        <div class="quiz-step active" data-step="1">
+                            <p>What defines your style?</p>
+                            <div class="quiz-options">
+                                <button class="quiz-opt">Minimalist & Subtle</button>
+                                <button class="quiz-opt">Royal & Bold</button>
+                            </div>
+                        </div>
+                        <div id="quiz-result" class="hidden">
+                            <h4>Your Match: Traditional Indigo Ajrak</h4>
+                            <p>A timeless symbol of peace and heritage.</p>
+                            <button class="btn primary">Shop Your Match</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Featured Products -->
+            <section id="featured" class="featured reveal">
+                <div class="section-header">
+                    <span class="subtitle">Royal Picks</span>
+                    <h2>Featured Treasures</h2>
+                </div>
+                <div class="product-grid">
+                    <!-- Product 1: 360 View Enabled -->
+                    <div class="product-card has-360"
+                        data-story="Ajrak is a 5000-year-old symbol of the Indus Valley Civilization, dyed with natural indigo and madder.">
+                        <div class="product-badge">360° View</div>
+                        <div class="product-image">
+                            <img src="hero-bg.jpg" alt="Traditional Heritage">
+                            <div class="view-360-overlay"><i class="fa-solid fa-arrows-spin"></i><span>Rotate</span>
+                            </div>
+                            <div class="story-overlay">
+                                <div class="story-content">
+                                    <h4>Heritage Story</h4>
+                                    <p></p>
+                                </div>
+                            </div>
+                            <div class="product-actions">
+                                <button class="wishlist-btn"><i class="fa-solid fa-heart"></i></button>
+                                <button><i class="fa-solid fa-cart-plus"></i></button>
+                            </div>
+                        </div>
+                        <div class="product-details">
+                            <span class="category">Handprint</span>
+                            <h3>Royal Sindhi Ensemble</h3>
+                            <div class="product-price">
+                                <span class="new-price">Rs. 8,500</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Product 2 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?q=80&w=1470&auto=format&fit=crop"
+                                alt="Ajrak Shawl">
+                            <div class="product-actions">
+                                <button><i class="fa-solid fa-heart"></i></button>
+                                <button><i class="fa-solid fa-cart-plus"></i></button>
+                            </div>
+                        </div>
+                        <div class="product-details">
+                            <span class="category">Men's</span>
+                            <h3>Traditional Indigo Ajrak</h3>
+                            <div class="product-price">
+                                <span class="new-price">Rs. 3,200</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Testimonials -->
+                <section class="testimonials reveal">
+                    <div class="section-header">
+                        <span class="subtitle">Global Community</span>
+                        <h2>Voices of Mehran</h2>
+                    </div>
+                    <div class="testimonial-slider">
+                        <div class="testimonial-card">
+                            <div class="stars">★★★★★</div>
+                            <p>"The quality of this Ajrak is unlike anything I've seen. It feels like carrying a piece
+                                of history."</p>
+                            <span class="author">— Ahmed S.</span>
+                        </div>
+                    </div>
+                </section>
+            </section>
+    </main>
+
+    <!-- WhatsApp Cart Sidebar -->
+    <div id="cart-sidebar" class="cart-sidebar">
+        <div class="cart-header">
+            <h3>Your Selection</h3>
+            <button id="close-cart">&times;</button>
+        </div>
+        <div class="cart-items">
+            <!-- Items would go here -->
+            <p class="empty-msg">Your cart is as light as par-e-huma. Add something royal!</p>
+        </div>
+        <div class="cart-footer">
+            <div class="total">Total: Rs. 0</div>
+            <a href="https://wa.me/923000000000?text=I'd like to confirm my order for Mehran Sindh"
+                class="whatsapp-checkout">
+                <i class="fa-brands fa-whatsapp"></i> Confirm via WhatsApp
+            </a>
+        </div>
+    </div>
+
+    <!-- Sticky Floating Actions -->
+    <div class="floating-actions">
+        <a href="https://wa.me/923000000000" class="float-wa"><i class="fa-brands fa-whatsapp"></i></a>
+        <button class="btn primary buy-now-sticky">Buy Now</button>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+
+        <div class="footer-container">
+            <div class="footer-brand">
+                <div class="logo">
+                    <a href="#">
+                        <img src="logo.png" alt="Mehran Sindh Footer Logo" class="brand-logo white-logo">
+                    </a>
+                </div>
+                <p>Preserving the 5000-year-old heritage of the Indus Valley through artisanal crafts and traditional
+                    textiles.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Shop Heritage</a></li>
+                    <li><a href="#">Our Story</a></li>
+                    <li><a href="#">Size Guide</a></li>
+                </ul>
+            </div>
+            <div class="footer-newsletter">
+                <h4>Newsletter</h4>
+                <p>Join our heritage community for exclusive updates.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Email Address">
+                    <button type="submit"><i class="fa-solid fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Mehran Sindh. All Rights Reserved. Designed with Royal Elegance.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
